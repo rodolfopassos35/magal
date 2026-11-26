@@ -843,5 +843,18 @@
       "assets/images/imoveis/imoveil-2762-video-2.mp4",
       "assets/images/imoveis/imoveil-2762-video-1.mp4"
     ]
+  },
+  {
+    "id": "imovel-5550",
+    "titulo": "chácara à Venda",
+    "categoria": "chácara",
+    "area": "1000 m²",
+    "localizacao": "",
+    "preco": "sob consulta",
+    "descricao": "🌳 Chácara à Venda | 📐 Terreno de 1.000 m² (150 m² de área construída) | 🛏️ 2 quartos (sendo 1 suíte), sala, cozinha e lavabo | 🍖 Área gourmet com churrasqueira e banheiro externo + Varanda | ⚽ Campo de futebol + Pomar de frutas + Caixa d'água de 5.000L | 🚗 Garagem descoberta para até 4 carros | 📜 Documentação em dia",
+    "fotos": [
+      "assets/images/imoveis/imovel-5550-1.webp"
+    ],
+    "videos": []
   }
 ]

@@ -1460,5 +1460,23 @@
       "assets/images/veiculos/veiculo-9127-2.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "veiculo-6189",
+    "titulo": "Caminhão ano 71",
+    "categoria": "Caminhão",
+    "ano": "1971",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "Sob Consulta",
+    "descricao": "🚚 Mercedes-Benz 1513 1971 | ⚙️ Mecânica operacional + Freio a ar | ✨ Todo OK (pronto para trabalhar) | 🔄 Vende ou troca por algo de interesse",
+    "fotos": [
+      "assets/images/veiculos/veiculo-6189-1.webp",
+      "assets/images/veiculos/veiculo-6189-2.webp",
+      "assets/images/veiculos/veiculo-6189-3.webp",
+      "assets/images/veiculos/veiculo-6189-4.webp",
+      "assets/images/veiculos/veiculo-6189-5.webp"
+    ],
+    "videos": []
   }
 ]
