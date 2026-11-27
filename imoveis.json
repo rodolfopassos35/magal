@@ -726,9 +726,9 @@
     "titulo": "Casa bairro matão",
     "categoria": "Casa",
     "area": "",
-    "localizacao": "Matão - Sumaré/SP",
+    "localizacao": "Matão - Sumaré-SP",
     "preco": "R$145.000,00",
-    "descricao": "🏡 Casa no Matão (Sumaré/SP) | 🚪 5 cômodos + Garagem | 🛣️ Asfalto, luz, água e rede de esgoto | 📜 Documento: Contrato de posse da prefeitura com firma reconhecida | 💰 R$ 145.000 (R$ 100. 000 à vista + restante parcelado ou aceita carro de menor valor na troca).",
+    "descricao": "🏡 Casa no Matão (Sumaré-SP) | 🚪 5 cômodos + Garagem | 🛣️ Asfalto, luz, água e rede de esgoto | 📜 Documento: Contrato de posse da prefeitura com firma reconhecida | 💰 R$ 145.000 (R$ 100. 000 à vista + restante parcelado ou aceita carro de menor valor na troca).",
     "fotos": [
       "assets/images/imoveis/imovel-5773-1.webp",
       "assets/images/imoveis/imovel-5773-2.webp",
@@ -797,7 +797,7 @@
     "titulo": "Casa à venda no Jd. Boa Esperança",
     "categoria": "Casa",
     "area": "125 m²",
-    "localizacao": "Hortolândia/SP",
+    "localizacao": "Hortolândia-SP",
     "preco": "R$ 180.000,00",
     "descricao": "🏡 Casa no Jd. Boa Esperança (Hortolândia/SP - Divisa com Denadai e Bom Retiro, Sumaré) | 📐 Terreno de 125 m² (8m de frente) | 🛏️ 3 dormitórios, 2 banheiros, sala, cozinha e lavanderia | 🧱 Toda na laje e piso frio | 🚗 Garagem coberta para 1 carro e 1 moto | 📍 Excelente localização: ônibus (Campinas/Hortolândia) na esquina, próx. a mercados, padaria, farmácia, escola, creche e UBS | 📜 Documentação em andamento pela prefeitura.",
     "fotos": [
@@ -812,10 +812,10 @@
   },
   {
     "id": "imovel-5466",
-    "titulo": "casa à Venda em Rubinéia/SP",
+    "titulo": "casa à Venda em Rubinéia-SP",
     "categoria": "casa",
     "area": "1000 m²",
-    "localizacao": "Rubinéia/SP",
+    "localizacao": "Rubinéia-SP",
     "preco": "R$ 350.000,00",
     "descricao": "🏡 Casa de Lazer em Rubinéia/SP (Divisa SP / MS) | 📐 Terreno de 1. 000 m² (350 m² de área construída) | 🛏️ 4 quartos (sendo 1 suíte), sala, cozinha e área com garagem | 🏊 Piscina + Local excelente para pesca esportiva (estrutura ideal para descanso e férias em família) | 💰 R$ 350.000,00 | 🔄 Aceita troca por carro ou caminhonete.",
     "fotos": [
@@ -833,9 +833,9 @@
     "titulo": "Madeireira à Venda",
     "categoria": "Madeireira",
     "area": "",
-    "localizacao": "Santa Bárbara d'Oeste/SP",
+    "localizacao": "Santa Bárbara d'Oeste-SP",
     "preco": "Sob Consulta",
-    "descricao": "🪵 Madeireira à Venda | 📍 Rua da Agricultura, 952 - Loteamento Industrial, Santa Bárbara d'Oeste/SP (CEP: 13454-000) | 💰 Valor a combinar.",
+    "descricao": "🪵 Madeireira à Venda | 📍 Rua da Agricultura, 952 - Loteamento Industrial, Santa Bárbara d'Oeste-SP (CEP: 13454-000) | 💰 Valor a combinar.",
     "fotos": [
       "assets/images/imoveis/imoveil-2762-1.webp"
     ],
@@ -856,5 +856,73 @@
       "assets/images/imoveis/imovel-5550-1.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "imovel-6449",
+    "titulo": "Sobrado",
+    "categoria": "Imóvel",
+    "area": "",
+    "localizacao": "Hortolândia-SP",
+    "preco": "R$ 170.000,00",
+    "descricao": "🏠 Sobrado à Venda em Hortolândia/SP (Próx. ao Vila Flora) | 🏗️ Parte superior pronta | 📍 Excelente localização: próx. a mercado, padaria, açougue, farmácia, posto de gasolina e posto de saúde | 💰 R$ 170.000 | 🔄 Aceita carro de menor valor como parte do pagamento",
+    "fotos": [
+      "assets/images/imoveis/imovel-6449-1.webp",
+      "assets/images/imoveis/imovel-6449-2.webp",
+      "assets/images/imoveis/imovel-6449-3.webp",
+      "assets/images/imoveis/imovel-6449-4.webp",
+      "assets/images/imoveis/imovel-6449-5.webp",
+      "assets/images/imoveis/imovel-6449-6.webp",
+      "assets/images/imoveis/imovel-6449-7.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "imovel-8518",
+    "titulo": "Fazenda à Venda",
+    "categoria": "Fazenda",
+    "area": " 247 ha",
+    "localizacao": "Bom Sucesso/MG",
+    "preco": "Sob Consulta",
+    "descricao": "🌾Fazenda de Café e Gado à Venda em Bom Sucesso/MG | 📐 Área Total: 247 ha (Solo tipo Culturão — 40 ha lavoura, 130 ha pasto formado, 20 ha área p/ expandir café, 50 ha reserva legal e 7 ha represa/estrutura) | ☕ Cafeicultura: 210.000 pés de café arábica (9 a 10 anos), 95% mecanizada e 100% irrigada + terreirão de secagem | 💧 Recursos Hídricos: Rica em água, maior represa da região (4,5 ha de lâmina d'água) + 1 poço semi-artesiano | 🏛️ Benfeitorias: Casarão sede histórico (Séc. XVIII) totalmente reformado, 2 casas de funcionários reformadas, 3 baias para cavalos, 2 depósitos e 1 curral para confinamento | ⚡ Energia: Usina fotovoltaica com 105 placas (autossuficiente) | 🚜 Maquinário Incluso (Porteira Fechada, exceto animais): Trator Valtra cafeeiro, 2 carretas basculantes, trincha, tanque pulverizador e moto Honda Bros | 📍 Acesso: 10 km da rodovia (estrada boa)",
+    "fotos": [
+      "assets/images/imoveis/imovel-8518-1.webp",
+      "assets/images/imoveis/imovel-8518-2.webp",
+      "assets/images/imoveis/imovel-8518-3.webp",
+      "assets/images/imoveis/imovel-8518-4.webp",
+      "assets/images/imoveis/imovel-8518-5.webp",
+      "assets/images/imoveis/imovel-8518-6.webp",
+      "assets/images/imoveis/imovel-8518-7.webp",
+      "assets/images/imoveis/imovel-8518-8.webp",
+      "assets/images/imoveis/imovel-8518-9.webp",
+      "assets/images/imoveis/imovel-8518-10.webp",
+      "assets/images/imoveis/imovel-8518-11.webp",
+      "assets/images/imoveis/imovel-8518-12.webp",
+      "assets/images/imoveis/imovel-8518-13.webp",
+      "assets/images/imoveis/imovel-8518-14.webp",
+      "assets/images/imoveis/imovel-8518-15.webp",
+      "assets/images/imoveis/imovel-8518-16.webp",
+      "assets/images/imoveis/imovel-8518-17.webp",
+      "assets/images/imoveis/imovel-8518-18.webp",
+      "assets/images/imoveis/imovel-8518-19.webp",
+      "assets/images/imoveis/imovel-8518-20.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "imovel-5481",
+    "titulo": "Casa Parque Cidade, Campinas",
+    "categoria": "Casa",
+    "area": "",
+    "localizacao": "Campinas-SP",
+    "preco": "R$ 130.000,00",
+    "descricao": "🏡 Casa à Venda | 📍 Rua São Paulo, Parque Cidade (Rua na frente, totalmente murada, com água e luz) | 🛏️ 2 quartos | 🛋️ Sala com ar-condicionado incluso | 🍳 Cozinha com móveis planejados e bancada em mármore | 🍖 Área gourmet completa (móveis planejados, mármore, fogão a lenha e cooktop) | 🧺 Área de lavanderia grande | 🌿 Pequeno jardim iluminado com pé de acerola | 🚗 Garagem para 2 carros | 📜 Documentação: Área verde com contrato de gaveta reconhecido firma em cartório (ótima oportunidade para sair do aluguel)",
+    "fotos": [
+      "assets/images/imoveis/imovel-5481-1.webp"
+    ],
+    "videos": [
+      "assets/images/imoveis/imovel-5481-video-1.mp4",
+      "assets/images/imoveis/imovel-5481-video-2.mp4",
+      "assets/images/imoveis/imovel-5481-video-3.mp4"
+    ]
   }
 ]

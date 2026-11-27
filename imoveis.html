@@ -399,6 +399,17 @@
       const modal = document.getElementById("modal-imovel");
       const btnFechar = document.getElementById("btn-fechar-modal");
 
+      function normalizarTexto(texto) {
+        return (texto || "")
+          .toString()
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/[^a-z0-9\s]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
       // Carrega os imóveis do JSON
       fetch("imoveis.json")
         .then((res) => res.json())
@@ -413,10 +424,11 @@
 
       if (campoBusca) {
         campoBusca.addEventListener("input", (e) => {
-          const termo = e.target.value.toLowerCase().trim();
+          const termo = e.target.value;
 
           if (btnLimpar) {
-            btnLimpar.style.display = termo.length > 0 ? "block" : "none";
+            btnLimpar.style.display =
+              termo.trim().length > 0 ? "block" : "none";
           }
 
           filtrarCards(termo);
@@ -439,20 +451,50 @@
       }
 
       function filtrarCards(termo) {
+        const palavras = normalizarTexto(termo).split(" ").filter(Boolean);
+
+        if (palavras.length === 0) {
+          renderizarCards(listaImoveis);
+          return;
+        }
+
         const resultados = listaImoveis.filter((item) => {
-          return (
-            item.titulo.toLowerCase().includes(termo) ||
-            item.categoria.toLowerCase().includes(termo) ||
-            (item.localizacao &&
-              item.localizacao.toLowerCase().includes(termo)) ||
-            (item.descricao && item.descricao.toLowerCase().includes(termo))
+          const conteudoItem = normalizarTexto(
+            [
+              item.titulo,
+              item.categoria,
+              item.area,
+              item.localizacao,
+              item.descricao,
+            ].join(" "),
           );
+
+          return palavras.every((palavra) => conteudoItem.includes(palavra));
         });
 
         renderizarCards(resultados);
       }
 
       function renderizarCards(imoveis) {
+        if (!imoveis || imoveis.length === 0) {
+          container.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; padding: 40px 20px; background: #f8f9fa; border-radius: 10px;">
+              <p style="font-size: 1.05rem; color: #444; margin-bottom: 12px;">
+                Nenhum imóvel encontrado para essa busca.
+              </p>
+              <button
+                type="button"
+                onclick="document.getElementById('btn-limpar-busca')?.click()"
+                class="btn-primary"
+                style="border: none; cursor: pointer;"
+              >
+                Limpar busca
+              </button>
+            </div>
+          `;
+          return;
+        }
+
         container.innerHTML = imoveis
           .map((i) => {
             const videos = i.videos || (i.video ? [i.video] : []);

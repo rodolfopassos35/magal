@@ -1478,5 +1478,76 @@
       "assets/images/veiculos/veiculo-6189-5.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "veiculo-8352",
+    "titulo": "Ford F250 XLS ",
+    "categoria": "Caminhonete",
+    "ano": "1999",
+    "km": "",
+    "combustivel": "N/A",
+    "preco": "130.000,00",
+    "descricao": "🛻 Ford F-250 XLS 1999 (Completa) | ⚙️ Tudo funcionando (ar-condicionado será entregue consertado) | 📜 Documentação tudo em dia | 💰 R$ 130.000 | 🔄 Aceita carro de até R$ 50.000 como parte do pagamento",
+    "fotos": [
+      "assets/images/veiculos/veiculo-8352-1.webp",
+      "assets/images/veiculos/veiculo-8352-2.webp",
+      "assets/images/veiculos/veiculo-8352-3.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-1363",
+    "titulo": "Audi Q7",
+    "categoria": "Carro",
+    "ano": "",
+    "km": "N/A",
+    "combustivel": "N/A",
+    "preco": "Sob Consulta",
+    "descricao": "🔄 Troco este Audi em uma casa (volto uma diferença em dinheiro + parcelas) | 📍 Preferência de região: Matão, Maria Antônia ou Jd. Ipê (Sumaré/SP).",
+    "fotos": [
+      "assets/images/veiculos/veiculo-1363-1.webp",
+      "assets/images/veiculos/veiculo-1363-2.webp",
+      "assets/images/veiculos/veiculo-1363-3.webp",
+      "assets/images/veiculos/veiculo-1363-4.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-9434",
+    "titulo": "VW 23210",
+    "categoria": "Caminhão",
+    "ano": "2003",
+    "km": "670.000 KM",
+    "combustivel": "Diesel",
+    "preco": "Sob Consulta",
+    "descricao": "🚚 Volkswagen 23-210 2003 | ⚙️ Motor Cummins Série B | 🛣️ 670.000 km originais | 📋 Procedência: 2º dono (veículo de trabalho há 8 anos) | 🔄 Motivo da troca/venda: Precisa de caminhão cabinado | 💰 Valor: Sob Consulta.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-9434-4.webp",
+      "assets/images/veiculos/veiculo-9434-1.webp",
+      "assets/images/veiculos/veiculo-9434-2.webp",
+      "assets/images/veiculos/veiculo-9434-3.webp",
+      "assets/images/veiculos/veiculo-9434-5.webp",
+      "assets/images/veiculos/veiculo-9434-6.webp",
+      "assets/images/veiculos/veiculo-9434-7.webp",
+      "assets/images/veiculos/veiculo-9434-8.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-8258",
+    "titulo": "Porsche 2013",
+    "categoria": "Carro",
+    "ano": "2013",
+    "km": "N/A",
+    "combustivel": "N/A",
+    "preco": "150.000,00",
+    "descricao": "🏎️ Porsche 2013 | ✨ Carro inteiríssimo (impecável) | 💰 R$ 150. 000.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-8258-1.webp",
+      "assets/images/veiculos/veiculo-8258-2.webp",
+      "assets/images/veiculos/veiculo-8258-3.webp",
+      "assets/images/veiculos/veiculo-8258-4.webp"
+    ],
+    "videos": []
   }
 ]

@@ -596,17 +596,27 @@
         if (e.target === modal) fecharModal();
       });
 
+      function normalizarTexto(texto) {
+        return (texto || "")
+          .toString()
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/[^a-z0-9\s]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
       const campoBusca = document.getElementById("campo-busca");
       const btnLimpar = document.getElementById("btn-limpar-busca");
 
       if (campoBusca) {
-        // Evento ao digitar no campo
         campoBusca.addEventListener("input", (e) => {
-          const termo = e.target.value.toLowerCase().trim();
+          const termo = e.target.value;
 
-          // Exibe ou esconde o botão X conforme o texto digitado
           if (btnLimpar) {
-            btnLimpar.style.display = termo.length > 0 ? "block" : "none";
+            btnLimpar.style.display =
+              termo.trim().length > 0 ? "block" : "none";
           }
 
           filtrarCards(termo);
@@ -614,39 +624,49 @@
 
         campoBusca.addEventListener("keydown", (e) => {
           if (e.key === "Enter") {
-            campoBusca.blur(); // Tira o foco e fecha o teclado no mobile
+            campoBusca.blur();
           }
         });
 
-        // Evento ao clicar no botão X de limpar
         if (btnLimpar) {
           btnLimpar.addEventListener("click", () => {
             campoBusca.value = "";
             btnLimpar.style.display = "none";
             campoBusca.focus();
-            renderizarCards(listaVeiculos); // Ou listaImoveis no imoveis.html
+            renderizarCards(listaVeiculos);
           });
         }
       }
 
       function filtrarCards(termo) {
+        const palavras = normalizarTexto(termo).split(" ").filter(Boolean);
+
+        if (palavras.length === 0) {
+          renderizarCards(listaVeiculos);
+          return;
+        }
+
         const resultados = listaVeiculos.filter((item) => {
-          // Ou listaImoveis no imoveis.html
-          return (
-            item.titulo.toLowerCase().includes(termo) ||
-            item.categoria.toLowerCase().includes(termo) ||
-            (item.localizacao &&
-              item.localizacao.toLowerCase().includes(termo)) ||
-            (item.descricao && item.descricao.toLowerCase().includes(termo))
+          const conteudoItem = normalizarTexto(
+            [
+              item.titulo,
+              item.categoria,
+              item.ano,
+              item.combustivel,
+              item.localizacao,
+              item.descricao,
+            ].join(" "),
           );
+
+          return palavras.every((palavra) => conteudoItem.includes(palavra));
         });
 
         renderizarCards(resultados);
       }
+
       document.addEventListener("DOMContentLoaded", () => {
         const btnTop = document.getElementById("btnTop");
         if (btnTop) {
-          // Exibe o botão apenas quando rolar a página para baixo
           window.addEventListener("scroll", () => {
             if (window.scrollY > 300) {
               btnTop.classList.add("visible");
@@ -655,7 +675,6 @@
             }
           });
 
-          // Rola de forma suave até o topo ao clicar
           btnTop.addEventListener("click", () => {
             window.scrollTo({ top: 0, behavior: "smooth" });
           });
