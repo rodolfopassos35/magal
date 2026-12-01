@@ -332,6 +332,7 @@
     "km": "",
     "combustivel": "Diesel",
     "preco": "75.000,00",
+    "vendido": true,
     "descricao": "🚚 Ford F-600 1975 | 🔧 Motor Mercedes OM-352 turbinado | 🚘 Direção hidráulica | ⚙️ Embreagem hidráulica, eixo dianteiro e diferencial MB revisados | 🛠️ Freios a ar (c/ estacionário / 10 furos) | 🛞 Pneus bons | 🚛 Caçamba cadastrada e dentro das normas | 📜 Documentação ok | 💰 R$ 75.000",
     "fotos": [
       "assets/images/veiculos/veiculo-2907-1.webp",

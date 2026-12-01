@@ -924,5 +924,54 @@
       "assets/images/imoveis/imovel-5481-video-2.mp4",
       "assets/images/imoveis/imovel-5481-video-3.mp4"
     ]
+  },
+  {
+    "id": "imovel-4587",
+    "titulo": "Chácara à Venda",
+    "categoria": "Chácara",
+    "area": "6.000 m²",
+    "localizacao": "Pedreira",
+    "preco": "Sob Consulta",
+    "descricao": "🌳 Chácara à Venda ou Troca em Pedreira/SP | 📐 Terreno de 6. 000 m² | 🏡 Casa toda em porcelanato + Quiosque (precisa de reforma) | 🐟 Lago com peixes | 📍 Próximo a Sumaré (cerca de 1h20 de distância) | 📜 Documentação: Contrato de compra e venda com firma reconhecida em cartório | 🔄 Vende, parcela ou aceita troca por carro, caminhão, trator, casa, terreno ou chácara.",
+    "fotos": [
+      "assets/images/imoveis/imovel-4587-1.webp",
+      "assets/images/imoveis/imovel-4587-2.webp",
+      "assets/images/imoveis/imovel-4587-3.webp",
+      "assets/images/imoveis/imovel-4587-4.webp"
+    ],
+    "videos": [
+      "assets/images/imoveis/imovel-4587-video-1.mp4",
+      "assets/images/imoveis/imovel-4587-video-2.mp4",
+      "assets/images/imoveis/imovel-4587-video-3.mp4",
+      "assets/images/imoveis/imovel-4587-video-4.mp4"
+    ]
+  },
+  {
+    "id": "imovel-1664",
+    "titulo": "Imovel à Venda",
+    "categoria": "Imovel",
+    "area": "300 m²",
+    "localizacao": "Catanduva-SP",
+    "preco": "Sob Consulta",
+    "descricao": "🏢 Imóvel Comercial / Ponto à Venda em Catanduva-SP | 📐 2 pisos (300 m² embaixo + 300 m² em cima) | 🚻 4 banheiros (2 embaixo + 2 em cima) | 📍 Ótimo ponto comercial em frente a condomínio de prédios (já abrigou mercado, academia, padaria e outros) | 📜 Documentação: Regularizada na prefeitura, sem débitos e com 2 matrículas | 🔄 Aceita carro.",
+    "fotos": [
+      "assets/images/imoveis/imovel-1664-1.webp",
+      "assets/images/imoveis/imovel-1664-2.webp",
+      "assets/images/imoveis/imovel-1664-3.webp",
+      "assets/images/imoveis/imovel-1664-4.webp",
+      "assets/images/imoveis/imovel-1664-5.webp",
+      "assets/images/imoveis/imovel-1664-6.webp",
+      "assets/images/imoveis/imovel-1664-7.webp",
+      "assets/images/imoveis/imovel-1664-8.webp",
+      "assets/images/imoveis/imovel-1664-9.webp",
+      "assets/images/imoveis/imovel-1664-10.webp",
+      "assets/images/imoveis/imovel-1664-11.webp",
+      "assets/images/imoveis/imovel-1664-12.webp",
+      "assets/images/imoveis/imovel-1664-13.webp",
+      "assets/images/imoveis/imovel-1664-14.webp",
+      "assets/images/imoveis/imovel-1664-15.webp",
+      "assets/images/imoveis/imovel-1664-16.webp"
+    ],
+    "videos": []
   }
 ]
