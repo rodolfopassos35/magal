@@ -465,9 +465,9 @@
     "categoria": "carro",
     "ano": "2010",
     "km": "N/A",
-    "combustivel": "Flex",
-    "preco": "",
-    "descricao": "🚗 Volvo 2010 | 🛡️ Impecável (zera de motor, pneus, câmbio e procedência) | 📋 Laudo cautelar aprovado | 📜 Documentação ok | 🔄 Aceita troca p/ carro de menor/maior valor ou caminhão 3/4 (c/ pequena volta) | 💰 R$ 55.000",
+    "combustivel": "N/A",
+    "preco": "35.000,00",
+    "descricao": "🚗 Volvo 2010 | 🛡️ Impecável (zera de motor, pneus, câmbio e procedência) | 📋 Laudo cautelar aprovado | 📜 Documentação ok | 🔄 Aceita troca p/ carro de menor/maior valor ou caminhão 3/4 (c/ pequena volta) | 💰 R$ 35.000",
     "fotos": [
       "assets/images/veiculos/veiculo-2219-1.webp",
       "assets/images/veiculos/veiculo-2219-2.webp",
@@ -1548,6 +1548,46 @@
       "assets/images/veiculos/veiculo-8258-2.webp",
       "assets/images/veiculos/veiculo-8258-3.webp",
       "assets/images/veiculos/veiculo-8258-4.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-3187",
+    "titulo": "Ford F-350",
+    "categoria": "Caminhonete",
+    "ano": "1963",
+    "km": "N/A",
+    "combustivel": "N/A",
+    "preco": "65.000,00",
+    "descricao": "🛻 Ford F-350 1963 | ⚙️ Motor 608 (ótimo estado) + Diferencial, câmbio e suspensão revisados | 💺 Bancos Recaro | 💰 R$ 65. 000 | 🔄 Aceita carro de menor valor como parte do pagamento.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-3187-2.webp",
+      "assets/images/veiculos/veiculo-3187-1.webp",
+      "assets/images/veiculos/veiculo-3187-3.webp",
+      "assets/images/veiculos/veiculo-3187-4.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-6940",
+    "titulo": "Honda Civic LXL 1.8 Manual",
+    "categoria": "Carro",
+    "ano": "N/A",
+    "km": "N/A",
+    "combustivel": "Flex",
+    "preco": "64.000,00",
+    "descricao": "🚗 Honda Civic LXL 1.8 Manual | 🛣️ 192.000 km | ✨ 4 pneus novos + Manual e chave reserva | 📱 Multimídia de 10 polegadas (acompanha rádio original) + Câmera e sensor de ré | 📜 Documentação em dia (licenciado até 12/2027, recibo em branco) | 💰 Tabela FIPE: R$ 64.000",
+    "fotos": [
+      "assets/images/veiculos/veiculo-6940-7.webp",
+      "assets/images/veiculos/veiculo-6940-1.webp",
+      "assets/images/veiculos/veiculo-6940-2.webp",
+      "assets/images/veiculos/veiculo-6940-3.webp",
+      "assets/images/veiculos/veiculo-6940-4.webp",
+      "assets/images/veiculos/veiculo-6940-5.webp",
+      "assets/images/veiculos/veiculo-6940-6.webp",
+      "assets/images/veiculos/veiculo-6940-8.webp",
+      "assets/images/veiculos/veiculo-6940-9.webp",
+      "assets/images/veiculos/veiculo-6940-10.webp"
     ],
     "videos": []
   }

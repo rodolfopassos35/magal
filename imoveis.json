@@ -973,5 +973,26 @@
       "assets/images/imoveis/imovel-1664-16.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "imovel-1585",
+    "titulo": "Casa à Venda",
+    "categoria": "Casa",
+    "area": "",
+    "localizacao": "Proximo ao bairro Cantinati / Portelinha",
+    "preco": "R$ 70.000,00",
+    "descricao": "🏡 Casa à Venda ou Troca | 📍 Próx. ao bairro Cantinati / Portelinha (Asfalto na frente) | 🛏️ 4 cômodos + Banheiro | 🌿 Quintal pequeno | 🚗 Espaço para 1 carro | ⚠️ Obs.: Área verde | 💰 R$ 70.000 | 🔄 Aceita troca por casa de maior valor",
+    "fotos": [
+      "assets/images/imoveis/imovel-1585-1.webp",
+      "assets/images/imoveis/imovel-1585-2.webp",
+      "assets/images/imoveis/imovel-1585-3.webp",
+      "assets/images/imoveis/imovel-1585-4.webp",
+      "assets/images/imoveis/imovel-1585-5.webp",
+      "assets/images/imoveis/imovel-1585-6.webp",
+      "assets/images/imoveis/imovel-1585-7.webp",
+      "assets/images/imoveis/imovel-1585-8.webp",
+      "assets/images/imoveis/imovel-1585-9.webp"
+    ],
+    "videos": []
   }
 ]
