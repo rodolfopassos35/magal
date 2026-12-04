@@ -1590,5 +1590,47 @@
       "assets/images/veiculos/veiculo-6940-10.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "veiculo-1279",
+    "titulo": "MB Atego 2428",
+    "categoria": "Caminhão",
+    "ano": "",
+    "km": "459.000 KM",
+    "combustivel": "Diesel",
+    "preco": "285.000,00",
+    "descricao": "🚚 Mercedes-Benz Atego 2428 2011/2011 | 🛢️ Tanque de 17.000L (6 bocas) | 🛣️ 459.000 km (baixo km) | ✨ Todo original | 💰 R$ 285.000 (com tanque)",
+    "fotos": [
+      "assets/images/veiculos/veiculo-1279-1.webp",
+      "assets/images/veiculos/veiculo-1279-2.webp",
+      "assets/images/veiculos/veiculo-1279-3.webp",
+      "assets/images/veiculos/veiculo-1279-4.webp",
+      "assets/images/veiculos/veiculo-1279-5.webp",
+      "assets/images/veiculos/veiculo-1279-6.webp",
+      "assets/images/veiculos/veiculo-1279-7.webp",
+      "assets/images/veiculos/veiculo-1279-8.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-9405",
+    "titulo": "Scania 142",
+    "categoria": "Carreta",
+    "ano": "1986",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "145.000,00",
+    "descricao": "🚚 Scania 142 1986 | ⚙️ Câmbio 8 marchas + Ar-condicionado | ✨ Caminhão de fino trato (o mais novo do Brasil) | 💰 R$ 145. 000 (escuta oferta).",
+    "fotos": [
+      "assets/images/veiculos/veiculo-9405-3.webp",
+      "assets/images/veiculos/veiculo-9405-1.webp",
+      "assets/images/veiculos/veiculo-9405-2.webp",
+      "assets/images/veiculos/veiculo-9405-4.webp",
+      "assets/images/veiculos/veiculo-9405-5.webp",
+      "assets/images/veiculos/veiculo-9405-6.webp",
+      "assets/images/veiculos/veiculo-9405-7.webp",
+      "assets/images/veiculos/veiculo-9405-8.webp"
+    ],
+    "videos": []
   }
 ]
