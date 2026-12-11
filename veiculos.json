@@ -1632,5 +1632,203 @@
       "assets/images/veiculos/veiculo-9405-8.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "veiculo-3004",
+    "titulo": "🚗 Audi A5",
+    "categoria": "Carro",
+    "ano": "2015",
+    "km": "74.000 KM",
+    "combustivel": "N/A",
+    "preco": "189.990,00",
+    "descricao": "🚗 Audi A5 2. 0 TFSI Cabriolet Ambition S Tronic 2015 | ⚙️ Automático, 225 cv e Tração Integral | 🛣️ 74. 000 km | ✨ Completo (bancos exclusivos com ajuste elétrico, rodas personalizadas, pneus novos, multimídia original, chave presencial, manual e chave reserva) | 💰 R$ 189. 990 | 💳 911 Cars: Aceita troca, financiamento e cartão em até 21x.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-3004-1.webp",
+      "assets/images/veiculos/veiculo-3004-2.webp",
+      "assets/images/veiculos/veiculo-3004-3.webp",
+      "assets/images/veiculos/veiculo-3004-4.webp",
+      "assets/images/veiculos/veiculo-3004-5.webp",
+      "assets/images/veiculos/veiculo-3004-6.webp",
+      "assets/images/veiculos/veiculo-3004-7.webp",
+      "assets/images/veiculos/veiculo-3004-8.webp",
+      "assets/images/veiculos/veiculo-3004-9.webp",
+      "assets/images/veiculos/veiculo-3004-10.webp",
+      "assets/images/veiculos/veiculo-3004-11.webp",
+      "assets/images/veiculos/veiculo-3004-12.webp",
+      "assets/images/veiculos/veiculo-3004-13.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-6281",
+    "titulo": "Ford Cargo",
+    "categoria": "Caminhão",
+    "ano": "",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "113.000,00",
+    "descricao": "🚚 Ford Cargo 1989 | ⚙️ Motor 1620 Turbinado + Direção hidráulica (mecânica boa) | 🛞 Pneus bons (dianteiros sem câmara) | 💰 R$ 113.000",
+    "fotos": [
+      "assets/images/veiculos/veiculo-6281-1.webp",
+      "assets/images/veiculos/veiculo-6281-2.webp",
+      "assets/images/veiculos/veiculo-6281-3.webp",
+      "assets/images/veiculos/veiculo-6281-4.webp"
+    ],
+    "videos": [
+      "assets/images/veiculos/veiculo-6281-video-1.mp4"
+    ]
+  },
+  {
+    "id": "veiculo-2011",
+    "titulo": "Mercedes-Benz 1620",
+    "categoria": "Caminhão",
+    "ano": "1996",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "158.000,00",
+    "descricao": "🚚 Mercedes-Benz 1620 Truck 1996 | ⚙️ Motor, câmbio, diferencial, compressor de ar e elétrica em dia | 🛑 Freio a ar e estacionário em perfeito estado + Suspensor no truck | 🛞 Calçado de pneus | ✨ Perfeito estado de conservação (só pegar e trabalhar) | 📜 Documentação em dia | 💰 R$ 158. 0.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-2011-6.webp",
+      "assets/images/veiculos/veiculo-2011-4.webp",
+      "assets/images/veiculos/veiculo-2011-1.webp",
+      "assets/images/veiculos/veiculo-2011-2.webp",
+      "assets/images/veiculos/veiculo-2011-3.webp",
+      "assets/images/veiculos/veiculo-2011-5.webp",
+      "assets/images/veiculos/veiculo-2011-7.webp",
+      "assets/images/veiculos/veiculo-2011-8.webp",
+      "assets/images/veiculos/veiculo-2011-9.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-6137",
+    "titulo": "Mercedes-Benz 1620",
+    "categoria": "Caminhão",
+    "ano": "2003",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "195.000,00",
+    "descricao": "🚚 Mercedes-Benz 1620 Truck 2003 | ⚙️ Motor, câmbio, diferencial, compressor de ar e elétrica em dia | 🛑 Freio a ar e estacionário em perfeito estado + Suspensor no truck | 🛞 Calçado de pneus | ✨ Novo de tudo (só pegar e trabalhar) | 📜 Documentação em dia | 💰 R$ 195. 000.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-6137-3.webp",
+      "assets/images/veiculos/veiculo-6137-1.webp",
+      "assets/images/veiculos/veiculo-6137-2.webp",
+      "assets/images/veiculos/veiculo-6137-4.webp",
+      "assets/images/veiculos/veiculo-6137-5.webp",
+      "assets/images/veiculos/veiculo-6137-6.webp",
+      "assets/images/veiculos/veiculo-6137-7.webp",
+      "assets/images/veiculos/veiculo-6137-8.webp",
+      "assets/images/veiculos/veiculo-6137-9.webp",
+      "assets/images/veiculos/veiculo-6137-10.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-2316",
+    "titulo": "Kia Bongo",
+    "categoria": "Carro",
+    "ano": "2012",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "35.000,00",
+    "descricao": "🚚 Kia Bongo K2500 2012 | ❄️ Baú refrigerado | ⚠️ Obs.: Motor fundido | 💰 R$ 35. 000 (na mão)5.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-2316-1.webp",
+      "assets/images/veiculos/veiculo-2316-2.webp",
+      "assets/images/veiculos/veiculo-2316-3.webp",
+      "assets/images/veiculos/veiculo-2316-4.webp"
+    ],
+    "video": [
+      "assets/images/veiculos/veiculo-2316.mp4"
+    ]
+  },
+  {
+    "id": "veiculo-2157",
+    "titulo": "Scania 113",
+    "categoria": "Carreta",
+    "ano": "1997",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "190.000,00",
+    "descricao": "🚚 Conjunto Scania 113 Toco 1997 + Carreta Facchini 1997 | ⚙️ Cavalo impecável em ótimo estado + Carreta 3 eixos com suspensor em 2 eixos (tudo em ordem) | ✨ Conjunto zero (cavalo e carreta) | 💰 R$ 190. 000.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-2157-5.webp",
+      "assets/images/veiculos/veiculo-2157-1.webp",
+      "assets/images/veiculos/veiculo-2157-2.webp",
+      "assets/images/veiculos/veiculo-2157-3.webp",
+      "assets/images/veiculos/veiculo-2157-4.webp",
+      "assets/images/veiculos/veiculo-2157-6.webp",
+      "assets/images/veiculos/veiculo-2157-7.webp"
+    ],
+    "video": [
+      "assets/images/veiculos/veiculo-2157-1.mp4"
+    ]
+  },
+  {
+    "id": "veiculo-3314",
+    "titulo": "GMC 15-190",
+    "categoria": "Caminhão",
+    "ano": "1997",
+    "km": "N/A",
+    "combustivel": "Diesel",
+    "preco": "280.000,00",
+    "descricao": "🚚 GMC 15-190 1997 | ⚙️ Motor Cummins 220 | 🏗️ Munck Masal 20000 (3 lanças hidráulicas + 3 lanças manuais) | 🛞 6 rodas de alumínio | 📱 Multimídia + Câmera de ré | 💰 R$ 280. 00.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-3314-1.webp"
+    ],
+    "videos": [
+      "assets/images/veiculos/veiculo-3314-video-1.mp4",
+      "assets/images/veiculos/veiculo-3314-video-2.mp4"
+    ]
+  },
+  {
+    "id": "veiculo-1311",
+    "titulo": "Voyage",
+    "categoria": "Carro",
+    "ano": "1991",
+    "km": "N/A",
+    "combustivel": "Flex",
+    "preco": "19.000,00",
+    "descricao": "🚗 VW Voyage 1991/1992 | ✨ Bom de tudo (pneus, motor, câmbio, suspensão, estofados e pintura) | 📜 Documentação e procedência + Laudo cautelar aprovado | 💰 R$ 19.000 | 🔄 Aceita troca por carro mais novo financiado (continua pagando).",
+    "fotos": [
+      "assets/images/veiculos/veiculo-1311-1.webp",
+      "assets/images/veiculos/veiculo-1311-2.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-8118",
+    "titulo": "VW Gol",
+    "categoria": "Carro",
+    "ano": "2008",
+    "km": "N/A",
+    "combustivel": "N/A",
+    "preco": "22.000,00",
+    "descricao": "🚗 VW Gol 1. 0 (Básico) 2008/2008 | ✨ Lata, motor, câmbio, estofamento, pneus e suspensão em perfeito estado de conservação | 📜 Documentação em dia | 💰 R$ 22. 000 | 🔄 Venda ou troca por carro já financiado (para assumir prestação).",
+    "fotos": [
+      "assets/images/veiculos/veiculo-8118-1.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-9338",
+    "titulo": "Chery Tiggo",
+    "categoria": "Carro",
+    "ano": "2025",
+    "km": "000.000 KM",
+    "combustivel": "Gasolina",
+    "preco": "159.990,00",
+    "descricao": "🚗 Chery Tiggo 8 Pro SUV 2025/2026 | ⚙️ Motor 1. 5 Turbo (Gasolina) | 🛣️ 40. 000 km | ✨ 7 lugares, segundo dono, revisões na concessionária, garantia de 7 anos de fábrica, manual e chave reserva (sem detalhes) | 📜 Cautelar 100% aprovada | 💰 R$ 159. 990 (no dinheiro) | 🔄 Na troca: R$ 172.000 (Tabela FIPE).",
+    "fotos": [
+      "assets/images/veiculos/veiculo-9338-1.webp",
+      "assets/images/veiculos/veiculo-9338-2.webp",
+      "assets/images/veiculos/veiculo-9338-3.webp",
+      "assets/images/veiculos/veiculo-9338-4.webp",
+      "assets/images/veiculos/veiculo-9338-5.webp",
+      "assets/images/veiculos/veiculo-9338-6.webp",
+      "assets/images/veiculos/veiculo-9338-7.webp",
+      "assets/images/veiculos/veiculo-9338-8.webp"
+    ],
+    "videos": []
   }
 ]

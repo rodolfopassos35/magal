@@ -1038,5 +1038,62 @@
       "assets/images/imoveis/imovel-6971-32.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "imovel-2873",
+    "titulo": "Casa à Venda",
+    "categoria": "Casa",
+    "area": "",
+    "localizacao": "Águas de são Pedro/SP",
+    "preco": "R$ 160.000,00",
+    "descricao": "🏡 Casa à Venda | 📍 Floresta Escura (próx. a Águas de São Pedro/SP) | 🛏️ 2 quartos | 🛋️ Sala americana | 🚿 Banheiro com lavabo | 🧺 Lavanderia | 🚗 Garagem para 2 carros | 💰 R$ 160. 000 | 🔄 Aceita metade em dinheiro e metade em carro ou moto.",
+    "fotos": [
+      "assets/images/imoveis/imovel-2873-2.webp",
+      "assets/images/imoveis/imovel-2873-1.webp",
+      "assets/images/imoveis/imovel-2873-3.webp",
+      "assets/images/imoveis/imovel-2873-4.webp",
+      "assets/images/imoveis/imovel-2873-5.webp",
+      "assets/images/imoveis/imovel-2873-6.webp",
+      "assets/images/imoveis/imovel-2873-7.webp",
+      "assets/images/imoveis/imovel-2873-8.webp",
+      "assets/images/imoveis/imovel-2873-9.webp",
+      "assets/images/imoveis/imovel-2873-10.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "imovel-3003",
+    "titulo": "Casa à Venda",
+    "categoria": "Casa",
+    "area": "250 m²",
+    "localizacao": "Santa Rosa - matão - sumaré-sp",
+    "preco": "370.000,00",
+    "descricao": "🏡 2 Casas no Mesmo Terreno à Venda | 📍 Jardim Santa Rosa, Matão - Sumaré/SP (Rua sem saída) | 📐 Terreno: 250 m² | 🏠 Casa da frente: 3 quartos, sala, cozinha, banheiro e churrasqueira | 🏠 Casa dos fundos: 2 quartos, sala, cozinha e banheiro | 🚗 Garagem + Entradas independentes.",
+    "fotos": [
+      "assets/images/imoveis/imovel-3003-3.webp",
+      "assets/images/imoveis/imovel-3003-1.webp",
+      "assets/images/imoveis/imovel-3003-2.webp",
+      "assets/images/imoveis/imovel-3003-4.webp",
+      "assets/images/imoveis/imovel-3003-5.webp",
+      "assets/images/imoveis/imovel-3003-6.webp",
+      "assets/images/imoveis/imovel-3003-7.webp",
+      "assets/images/imoveis/imovel-3003-8.webp",
+      "assets/images/imoveis/imovel-3003-9.webp",
+      "assets/images/imoveis/imovel-3003-10.webp",
+      "assets/images/imoveis/imovel-3003-11.webp",
+      "assets/images/imoveis/imovel-3003-12.webp",
+      "assets/images/imoveis/imovel-3003-13.webp",
+      "assets/images/imoveis/imovel-3003-14.webp",
+      "assets/images/imoveis/imovel-3003-15.webp",
+      "assets/images/imoveis/imovel-3003-16.webp",
+      "assets/images/imoveis/imovel-3003-17.webp",
+      "assets/images/imoveis/imovel-3003-18.webp",
+      "assets/images/imoveis/imovel-3003-19.webp",
+      "assets/images/imoveis/imovel-3003-20.webp",
+      "assets/images/imoveis/imovel-3003-21.webp",
+      "assets/images/imoveis/imovel-3003-22.webp",
+      "assets/images/imoveis/imovel-3003-23.webp"
+    ],
+    "videos": []
   }
 ]
