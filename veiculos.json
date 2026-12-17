@@ -142,6 +142,7 @@
     "combustivel": "Diesel",
     "preco": "118.000,00",
     "descricao": "🚚 Caminhão F-4000 2001 | ⛽ Diesel | 🛣️ 206.602 km | ⚙️ Câmbio manual | 💰 R$ 118.000",
+    "vendido": true,
     "fotos": [
       "assets/images/veiculos/f4000-1.webp",
       "assets/images/veiculos/f4000-2.webp",
@@ -234,6 +235,7 @@
     "combustivel": "Diesel",
     "preco": "35.000,00",
     "descricao": "🛻 Toyota Bandeirante 4x4 | 🔧 Motor Mercedes | 📜 Doc c/ 1 transferência pendente | 💰 Somente venda (não aceita troca)",
+    "vendido": true,
     "fotos": [
       "assets/images/veiculos/toyota-75.webp"
     ],
@@ -251,6 +253,7 @@
     "combustivel": "Diesel",
     "preco": "125.900,00",
     "descricao": "🚚 Caminhão 1214 ano 97 | 🔧 Motor 366 turbo | 🛠️ Suspensor no truck | 🛞 Calçado pega e trabalha | 🚛 Carroceria de 8.30 | 💰 R$ 125.900",
+    "vendido": true,
     "fotos": [
       "assets/images/veiculos/1214-97-1.webp",
       "assets/images/veiculos/1214-97-2.webp",
@@ -773,6 +776,7 @@
     "combustivel": "",
     "preco": "180.000,00",
     "descricao": "🚗 F 250 xltl 2005 | 🚙 6 cilindros | 💰 R$ 180.000",
+    "vendido": true,
     "fotos": [
       "assets/images/veiculos/veiculo-6103-1.webp",
       "assets/images/veiculos/veiculo-6103-2.webp",
@@ -1135,6 +1139,7 @@
     "combustivel": "Diesel",
     "preco": "70.000,00",
     "descricao": "🚚 MB 1519 Truck (6x2) 1977 | ⚙️ Motor OM-355/5 + Câmbio 6 marchas seco reduzido | 📜 Recibo em branco | 💰 R$ 70.000 | 🔄 Aceita carro na troca",
+    "vendido": true,
     "fotos": [
       "assets/images/veiculos/veiculo-2723-4.webp",
       "assets/images/veiculos/veiculo-2723-1.webp",
@@ -1830,5 +1835,22 @@
       "assets/images/veiculos/veiculo-9338-8.webp"
     ],
     "videos": []
+  },
+  {
+    "id": "veiculo-4775",
+    "titulo": "Ford F-1000",
+    "categoria": "Caminhoneta",
+    "ano": "1988",
+    "km": "N/A",
+    "combustivel": "",
+    "preco": "76.500,00",
+    "descricao": "🛻 Ford F-1000 1988 | ⚙️ Motor MWM 229 bom + Suspensão, câmbio e diferencial em dia | 🛞 Pneus novos | ✨ Nova e toda conservada | 📜 Laudo cautelar aprovado | 💰 R$ 76.500",
+    "fotos": [
+      "assets/images/veiculos/veiculo-4775-1.webp",
+      "assets/images/veiculos/veiculo-4775-2.webp"
+    ],
+    "videos": [
+      "assets/images/veiculos/veiculo-4775-video-1.mp4"
+    ]
   }
 ]
