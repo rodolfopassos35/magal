@@ -1852,5 +1852,44 @@
     "videos": [
       "assets/images/veiculos/veiculo-4775-video-1.mp4"
     ]
+  },
+  {
+    "id": "veiculo-3286",
+    "titulo": "Cruze 2013 67",
+    "categoria": "Carro",
+    "ano": "2013",
+    "km": "67.000 KM",
+    "combustivel": "Flex",
+    "preco": "Sob Consulta",
+    "descricao": "Cruze 2013 67 km rodado original bem conservado. vendo e pego carro menor valor com volta. carro do meu intere.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-3286-3.webp",
+      "assets/images/veiculos/veiculo-3286-5.webp",
+      "assets/images/veiculos/veiculo-3286-2.webp",
+      "assets/images/veiculos/veiculo-3286-1.webp",
+      "assets/images/veiculos/veiculo-3286-4.webp"
+    ],
+    "videos": []
+  },
+  {
+    "id": "veiculo-3407",
+    "titulo": "Fiat Uno",
+    "categoria": "Carro",
+    "ano": "2024",
+    "km": "N/A",
+    "combustivel": "N/A",
+    "preco": "15.000,00",
+    "descricao": "🚗 Fiat Uno 1. 4 2024 | ⚠️ Obs.: Pequena monta (sinistro) | ✨ Completo | 💰 R$ 15. 000 de entrada + 36x de R$ 1. 000 | 🤝 Direto com o dono.",
+    "fotos": [
+      "assets/images/veiculos/veiculo-3407-1.webp",
+      "assets/images/veiculos/veiculo-3407-5.webp",
+      "assets/images/veiculos/veiculo-3407-2.webp",
+      "assets/images/veiculos/veiculo-3407-3.webp",
+      "assets/images/veiculos/veiculo-3407-4.webp",
+      "assets/images/veiculos/veiculo-3407-6.webp"
+    ],
+    "videos": [
+      "assets/images/veiculos/veiculo-3407-video-1.mp4"
+    ]
   }
 ]
